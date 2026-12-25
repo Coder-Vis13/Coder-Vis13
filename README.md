@@ -12,7 +12,7 @@ A project management app that uses each project's own history to show where work
 *React, TypeScript, Express, PostgreSQL, Supabase*
 
 ### [ReadArchive](https://github.com/Coder-Vis13/RSS-App) · [Live app](https://readarchive.onrender.com/)
-One place to follow blogs, websites and YouTube channels. Paste a link, and it finds the feed for you.
+One place to follow blogs, websites and YouTube channels. Paste a link, and it finds the feed for you. Try the demo without signing up.
 
 *React, TypeScript, Express, PostgreSQL, Groq*
 
